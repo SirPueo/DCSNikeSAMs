@@ -1,7 +1,5 @@
 livery = {
-	{"MTR_Sensor",	DIFFUSE			,	"MTR_TTR_Texture", false};
-	{"MTR_Base",	DIFFUSE			,	"RadarBase_Texture", false};
-	{"RadarCover",	DIFFUSE			,	"radarCover", false};
-	{"MTR_Swivel",	DIFFUSE			,	"RadarPivot_Texture", false};
+	{"MTR_TTR_TRR_Covered", DIFFUSE, "MTR_TTR_Covered_Rebuilt_Texture_desert", true};
+	{"MTR_TTR_TRR_Covered", ROUGHNESS_METALLIC, "MTR_TTR_Covered_Rebuilt_Texture_RoughMet", true};
 }
 name = "desert"

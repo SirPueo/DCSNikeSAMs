@@ -1,6 +1,5 @@
 livery = {
-	{"TRR_Base",	DIFFUSE			,	"TRR_Base", false};
-	{"TRR_Swivel",	DIFFUSE			,	"TRRSwivel_Texture", false};
-	{"TRR_Sensor",	DIFFUSE			,	"TRR_Sensor", false};
+	{"TRR_V0", DIFFUSE, "TRR_Rebuilt_Texture_desert", true};
+	{"TRR_V0", ROUGHNESS_METALLIC, "TRR_Rebuilt_Texture_RoughMet", true};
 }
 name = "desert"

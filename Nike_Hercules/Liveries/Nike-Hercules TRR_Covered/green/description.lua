@@ -1,7 +1,5 @@
 livery = {
-	{"MTR_Base",	DIFFUSE			,	"TRRBase_Texture", false};
-	{"MTR_Swivel",	DIFFUSE			,	"TRRPivot_Texture", false};
-	{"RadarCover",	DIFFUSE			,	"radarCover", false};
-	{"MTR_Sensor",	DIFFUSE			,	"TRR_Texture", false};
+	{"MTR_TTR_TRR_Covered", DIFFUSE, "MTR_TTR_Covered_Rebuilt_Texture", true};
+	{"MTR_TTR_TRR_Covered", ROUGHNESS_METALLIC, "MTR_TTR_Covered_Rebuilt_Texture_RoughMet", true};
 }
 name = "green"

@@ -7,7 +7,7 @@ set_recursive_metatable(GT.chassis, GT_t.CH_t.MAZ543M);
 
 --3d model file
 GT.visual.shape = "HIPAR";
-GT.visual.shape_dstr = "HIPAR";
+GT.visual.shape_dstr = "HIPAR_destroyed";
 --GT.positioning = "ONLYHEIGTH"
 
 --sensor characteristics

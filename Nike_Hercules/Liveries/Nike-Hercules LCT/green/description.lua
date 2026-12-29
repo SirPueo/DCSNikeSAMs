@@ -1,4 +1,5 @@
 livery = {
-	{"LCT",	DIFFUSE			,	"LCT_Texture", false};
+	{"LCT", DIFFUSE, "LCT_Texture", true};
+	{"LCT", ROUGHNESS_METALLIC, "LCT_Texture_RoughMet", true};
 }
 name = "green"

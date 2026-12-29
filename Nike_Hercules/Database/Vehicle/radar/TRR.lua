@@ -7,7 +7,7 @@ set_recursive_metatable(GT.chassis, GT_t.CH_t.STATIC);
 GT.chassis.life = 4;
 
 GT.visual.shape = "TRR_V0";
-GT.visual.shape_dstr = "TRR_V0";
+GT.visual.shape_dstr = "TRR_V0_destroyed";
 GT.visual.fire_pos[2] = 1;
 
 GT.IR_emission_coeff = 0.05

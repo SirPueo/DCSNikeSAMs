@@ -1,6 +1,5 @@
 livery = {
-	{"TRR_Base",	DIFFUSE			,	"TRRBase_Texture", false};
-	{"TRR_Swivel",	DIFFUSE			,	"TRRPivot_Texture", false};
-	{"TRR_Sensor",	DIFFUSE			,	"TRR_Texture", false};
+	{"TRR_V0", DIFFUSE, "TRR_Rebuilt_Texture", true};
+	{"TRR_V0", ROUGHNESS_METALLIC, "TRR_Rebuilt_Texture_RoughMet", true};
 }
 name = "green"

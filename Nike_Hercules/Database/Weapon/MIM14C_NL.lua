@@ -33,7 +33,7 @@ local MIM14C_NL = {
 	Fi_excort = math.rad(125), --3.14152,
 	Fi_search = 99.9,
 	OmViz_max = 99.9, -- line-of-sight speed limit
-	ccm_k0 = 1.25, -- Countermeasures effectiveness 1.25 for -14B, 0.8 for -14C
+	ccm_k0 = 1.25, -- Countermeasures effectiveness 1.25 for -14B and -14C
 	warhead = enhanced_a2a_warhead(175, 900),
 	
 	

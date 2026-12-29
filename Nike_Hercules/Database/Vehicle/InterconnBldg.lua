@@ -5,7 +5,7 @@ set_recursive_metatable(GT, GT_t.generic_stationary)
 set_recursive_metatable(GT.chassis, GT_t.CH_t.MAZ543M);
 
 GT.visual.shape = "IntBldg"
-GT.visual.shape_dstr = "IntBldg"
+GT.visual.shape_dstr = "IntBldg_destroyed"
 
 --chassis
 GT.swing_on_run = false

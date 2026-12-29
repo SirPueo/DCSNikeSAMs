@@ -8,7 +8,7 @@ set_recursive_metatable(GT.chassis, GT_t.CH_t.MAZ543M);
 
 --3d model file
 GT.visual.shape = "LOPAR";
-GT.visual.shape_dstr = "LOPAR";
+GT.visual.shape_dstr = "LOPAR_destroyed";
 --GT.visual.fire_pos[2] = 1;
 
 --Burning after hit

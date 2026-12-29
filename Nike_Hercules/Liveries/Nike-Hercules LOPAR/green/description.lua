@@ -1,5 +1,5 @@
 livery = {
-	{"LOPAR_Base",	DIFFUSE			,	"LoparBase_Texture", false};
-	{"LOPAR_Dome",	DIFFUSE			,	"LoparAnt_Texture", false};
+	{"LOPAR", DIFFUSE, "LOPAR_Rebuilt_Texture", true};
+	{"LOPAR", ROUGHNESS_METALLIC, "LOPAR_Rebuilt_Texture_RoughMet", true};
 }
 name = "green"

@@ -1,6 +1,6 @@
 --Nike Hercules Mod
 --by SirPueo
---v0.1.2
+--v0.4.3
 
 declare_plugin("Nike_Hercules",
 {
@@ -9,7 +9,7 @@ displayName   = _("Nike Hercules"),
 shortName	  =   "NikeHercules",
 state		 	  = "installed",
 developerName	  = "Sir Pueo",
-version		 	  = "0.1.1",	
+version		 	  = "0.4.3",	
 info		  =    _("Adds the Nike Hercules System and various accompanying structures"),	 
 Skins	=
 	{
@@ -63,6 +63,7 @@ end
 --Sensors
 dofile(current_mod_path.."/Database/Sensors/sensors.lua")
 dofile(current_mod_path.."/Database/Structures/Objects.lua")
+dofile(current_mod_path.."/Database/Structures/LauncherArea.lua")
 
 
 -- Weapon file
@@ -91,5 +92,21 @@ vehicle_file("/Database/Vehicle/Single_LN_C_NL.lua")
 --vehicle_file("/Database/Vehicle/Single_LN_Nuc.lua") -- WIP
 vehicle_file("/Database/Vehicle/PowerBldg.lua")
 vehicle_file("/Database/Vehicle/InterconnBldg.lua")
+
+--Launcher Area Equipment
+vehicle_file("/Database/Vehicle/M54_Truck.lua")
+vehicle_file("/Database/Vehicle/Msl_Transporter.lua")
+vehicle_file("/Database/Vehicle/Msl_Trailer.lua")
+vehicle_file("/Database/Vehicle/Generator.lua")
+vehicle_file("/Database/Vehicle/Freq_Converter.lua")
+vehicle_file("/Database/Vehicle/Test_Mast.lua")
+vehicle_file("/Database/Vehicle/Mobile_LN_C.lua")
+
+--Underground launching section and magazine entrance
+vehicle_file("/Database/Vehicle/UG_Section_B.lua")
+vehicle_file("/Database/Vehicle/UG_Section_B_GER.lua")
+vehicle_file("/Database/Vehicle/UG_Section_C.lua")
+vehicle_file("/Database/Vehicle/UG_Section_C_NL.lua")
+vehicle_file("/Database/Vehicle/Mag_Entrance.lua")
 
 plugin_done()

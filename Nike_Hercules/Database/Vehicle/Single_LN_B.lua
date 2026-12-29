@@ -10,7 +10,7 @@ set_recursive_metatable(GT.chassis, GT_t.CH_t.MAZ543M);
 GT.chassis.life = 2;
 
 GT.visual.shape = "SingleLN_V1";
-GT.visual.shape_dstr = "SingleLN_V1"; ---------need to add destroyed model-----------------
+GT.visual.shape_dstr = "SingleLN_V1_destroyed";
 
 --chassis
 
@@ -24,6 +24,11 @@ GT.visual.fire_pos[1] = 2; -- center of burn at long axis shift(meters)
 GT.visual.fire_pos[2] = 0; -- center of burn shift at vertical shift(meters)
 GT.visual.fire_pos[3] = 0; -- center of burn at transverse axis shift(meters)
 GT.visual.fire_time = 1100; --burning time (seconds)
+
+--launcher erection: argument 3, 0 = lowered (alarm state green), 1 = raised (alarm state red)
+GT.animation_arguments = GT.animation_arguments or {};
+GT.animation_arguments.alarm_state = 3;
+GT.toggle_alarm_state_interval = 20; --seconds to raise or lower
 
 -- weapon systems
 
@@ -41,7 +46,7 @@ GT.WS[ws].LN[1].depends_on_unit = {{{"Nike-Hercules MTR","Nike-Hercules TTR"},},
 GT.WS[ws].LN[1].reactionTime = 6;
 GT.WS[ws].LN[1].PL[1].ammo_capacity = 1;
 GT.WS[ws].LN[1].PL[1].shot_delay = 10;
-GT.WS[ws].LN[1].PL[1].reload_time = 7200;
+GT.WS[ws].LN[1].PL[1].reload_time = 600; -- 10 minutes
 GT.WS[ws].LN[1].BR[1] = {connector_name = 'connector_1',drawArgument = 4 };
 
 GT.Name = "Nike Hercules ln_B";

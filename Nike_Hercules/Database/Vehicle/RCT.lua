@@ -6,7 +6,7 @@ set_recursive_metatable(GT, GT_t.generic_stationary)
 set_recursive_metatable(GT.chassis, GT_t.CH_t.MAZ543M);
 
 GT.visual.shape = "RCT"
-GT.visual.shape_dstr = "RCT"
+GT.visual.shape_dstr = "RCT_destroyed"
 
 GT.CustomAimPoint = {0,1.5,0}
 
